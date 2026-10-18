@@ -1,1 +1,17 @@
+# Training dataset
 spam.csv
+
+# Local SQLite databases — may contain submitted messages
+history.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local virtual environments and secrets
+.venv/
+venv/
+.env
